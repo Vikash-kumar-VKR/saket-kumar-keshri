@@ -50,18 +50,14 @@ const ShowcaseSection = () => {
           {/* LEFT */}
           <div className="first-project-wrapper" ref={project1ref}>
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="ScoreSpare" />
+              <img src="/images/Gemini_Generated_Image_2fbumd2fbumd2fbu.png" alt="ScoreSpare" />
             </div>
             <div className="text-content">
               <h2>
-                Perfect FootBall companion for u with a modern and stylish,
-                User-Friendly App called ScoreSpare
+                🛒 Dehati: Empowering Local Commerce, Delivered to Your Door
               </h2>
               <p className="text-white-50 md:text-xl">
-                An WebApp for the Football enthusiasts built by an enthusiast.
-                This app keeps you updated to European top 5 league + UCL + BPL,
-                with an integreted Football ChatBot to extend your Football
-                knowledge further.
+               Dehati is a high-performance E-commerce ecosystem built to bring local vendors and rural products to a global audience. Originally launched as a robust web platform, it has now been transformed into a sleek, user-friendly Android application. It’s designed for the modern shopper who values local roots but demands a premium, seamless digital shopping experience.
               </p>
             </div>
           </div>
@@ -70,15 +66,15 @@ const ShowcaseSection = () => {
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={project2ref}>
               <div className="image-wrapper bg-[#ffefdb]">
-                <img src="/images/project2.png" alt="BariBnb" />
+                <img src="/images/dehati_web.PNG" alt="BariBnb" />
               </div>
-              <h2> BariBnb - A Hotel booking Platform</h2>
+              <h2>Dehati - A Premium Local Marketplace</h2>
             </div>
             <div className="project" ref={project3ref}>
               <div className="image-wrapper bg-[#ffe7eb]">
-                <img src="/images/project3.png" alt="UsePopcorn" />
+                <img src="/images/dehati_admin.PNG" alt="UsePopcorn" />
               </div>
-              <h2> UsePopcorn - A movie finding App </h2>
+              <h2> Dehati Admin - An E-commerce Management Suite </h2>
             </div>
           </div>
         </div>

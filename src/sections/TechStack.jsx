@@ -36,7 +36,7 @@ const TechStack = () => {
           {techStackIcons.map((techStackIcon) => (
             <div
               key={techStackIcon.name}
-              className="card-border tech-card overflow-hidden group xl:rounded-full rounded-lg"
+              className="card-border tech-card overflow-hidden group xl:rounded-full  rounded-lg"
             >
               {/* The tech-card-animated-bg div is used to create a background animation when the 
                   component is hovered. */}
@@ -49,7 +49,7 @@ const TechStack = () => {
                 </div>
                 {/* The padding-x and w-full classes are used to add horizontal padding to the 
                     text and make it take up the full width of the component. */}
-                <div className="padding-x w-full">
+                <div className="padding-x mb-10 w-full">
                   {/* The p tag contains the name of the tech stack icon. */}
                   <p>{techStackIcon.name}</p>
                 </div>
@@ -68,7 +68,7 @@ const TechStack = () => {
                 <div className="tech-icon-wrapper">
                   <img src={techStackIcon.imgPath} alt="" />
                 </div>
-                <div className="padding-x w-full">
+                <div className="padding-x mb-12 w-full">
                   <p>{techStackIcon.name}</p>
                 </div>
               </div>

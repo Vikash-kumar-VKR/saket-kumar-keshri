@@ -152,24 +152,27 @@ const techStackIcons = [
 const expCards = [
   {
     review:
-      "Saket Keshri brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
+      "Saket Keshri brought creativity and technical expertise to the team, significantly improving our Application performance. His work has been invaluable in delivering faster experiences.",
     imgPath: "/images/exp1.png",
     logoPath: "/images/NoobDev.png",
-    title: "Frontend Developer",
-    date: "January 2023 - Present",
+    title: "Full-stack Developer and Graphic Designer",
+    date: "December 2025 - Present",
     responsibilities: [
-      "Developed and maintained user-facing features for the Hostinger website.",
-      "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+    "Architected and deployed 'Dehati', a high-performance E-commerce ecosystem featuring a Spring Boot backend and a synchronized Android mobile application.",
+    "Developed robust RESTful APIs using Spring Boot to handle secure transactions, real-time inventory management, and user authentication.",
+    "Engineered the 'Dehati' Android application using WebView technology, incorporating custom splash screens, progress tracking, and offline resilience logic.",
+    "Designed the complete visual identity for Dehati, including high-fidelity UI layouts, promotional graphics, and 2D animations for marketing materials.",
+    "Built a centralized Admin Suite to empower stakeholders with real-time data visualization and order orchestration capabilities.",
+    "Collaborated with the Business Planning team to translate rural commerce requirements into scalable technical features."
     ],
   },
   {
     review:
-      "Rakibul’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
+      "Keshri’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
     imgPath: "/images/exp2.png",
     logoPath: "/images/logo2.png",
     title: "Full Stack Developer",
-    date: "June 2020 - December 2023",
+    date: "August 2025 - November 2025",
     responsibilities: [
       "Led the development of Docker's web applications, focusing on scalability.",
       "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
@@ -178,16 +181,18 @@ const expCards = [
   },
   {
     review:
-      "Keshri’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
+      "A versatile developer who seamlessly bridged the gap between complex microservices and automated security. His work on AIOps-based monitoring significantly reduced system downtime.",
     imgPath: "/images/exp3.png",
     logoPath: "/images/logo3.png",
-    title: "React Native Developer",
-    date: "March 2019 - May 2020",
+    title: "Software Developer (Full Time)",
+    date: "January 2025 - August 2025",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
-    ],
+    "Architected and deployed scalable microservices using Spring Boot, Hibernate, and GoLang on AWS EC2 environments.",
+    "Containerized application modules using Docker to ensure environment consistency and rapid deployment cycles.",
+    "Engineered an AIOps-driven anomaly detection system utilizing Prometheus and Python LSTM models for predictive monitoring.",
+    "Integrated RabbitMQ to enable robust asynchronous processing and decoupling of high-traffic backend services.",
+    "Established a comprehensive DevSecOps pipeline using Jenkins for CI/CD and Semgrep for automated security scanning."
+  ],
   },
 ];
 
