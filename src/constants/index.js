@@ -1,3 +1,4 @@
+
 const navLinks = [
   {
     name: "Work",
@@ -15,10 +16,7 @@ const navLinks = [
     name: "Testimonials",
     link: "#testimonials",
   },
-  {
-    name: "About",
-    link: "/about"
-  }
+  
 ];
 
 const words = [
@@ -265,7 +263,7 @@ const socialImgs = [
   {
     name: "fb",
     url: "https://github.com/keshrisaket",
-    imgPath: "/images/fb.png",
+    imgPath: "/images/git.png",
   },
   {
     name: "x",

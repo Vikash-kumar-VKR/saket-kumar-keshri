@@ -41,23 +41,31 @@ const ShowcaseSection = () => {
       { opacity: 0 },
       { opacity: 1, duration: 1.5 }
     );
-  }, []);
-
+  }, []); 
+ 
   return (
     <section id="work" ref={sectionRef} className="app-showcase">
       <div className="w-full">
         <div className="showcaselayout">
-          {/* LEFT */}
+
           <div className="first-project-wrapper" ref={project1ref}>
-            <div className="image-wrapper">
-              <img src="/images/Gemini_Generated_Image_2fbumd2fbumd2fbu.png" alt="ScoreSpare" />
+            <div className="flex justify-center  relative overflow-hidden w-full">
+             
+              <div className="image-wrapper h-200 pt-30 w-full max-w-md overflow-hidden rounded-xl border border-slate-800 shadow-2xl">
+                <img src="/images/Gemini_Generated_Image_2fbumd2fbumd2fbu.png"
+                  alt="ScoreSpare"                
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </div> 
             </div>
-            <div className="text-content">
+
+            <div className="text-content ">
               <h2>
                 🛒 Dehati: Empowering Local Commerce, Delivered to Your Door
               </h2>
               <p className="text-white-50 md:text-xl">
-               Dehati is a high-performance E-commerce ecosystem built to bring local vendors and rural products to a global audience. Originally launched as a robust web platform, it has now been transformed into a sleek, user-friendly Android application. It’s designed for the modern shopper who values local roots but demands a premium, seamless digital shopping experience.
+                Dehati is a high-performance E-commerce ecosystem built to bring local vendors and rural products to a global audience. Originally launched as a robust web platform, it has now been transformed into a sleek, user-friendly Android application. It’s designed for the modern shopper who values local roots but demands a premium, seamless digital shopping experience.
               </p>
             </div>
           </div>
@@ -65,11 +73,15 @@ const ShowcaseSection = () => {
           {/* RIGHT */}
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={project2ref}>
+
+
+ 
+              
               <div className="image-wrapper bg-[#ffefdb]">
                 <img src="/images/dehati_web.PNG" alt="BariBnb" />
               </div>
               <h2>Dehati - A Premium Local Marketplace</h2>
-            </div>
+            </div> 
             <div className="project" ref={project3ref}>
               <div className="image-wrapper bg-[#ffe7eb]">
                 <img src="/images/dehati_admin.PNG" alt="UsePopcorn" />

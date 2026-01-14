@@ -1,7 +1,7 @@
 import React from 'react'
 import GlobE from '../components/Globe'
 import { socialImgs } from "../constants";
-
+import { FaGithub } from "react-icons/fa";
 const Footer = () => {
   return (
     <section className='pt-10'>
@@ -14,15 +14,15 @@ const Footer = () => {
           <div className="socials">
             {socialImgs.map((socialImg, index) => (
               <div key={index} className="icon">
-                <a 
-                  href={socialImg.url} 
-                  target="_blank" 
+                <a
+                  href={socialImg.url}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block transition-transform duration-200 hover:scale-110 hover:opacity-80"
                 >
-                  <img 
-                    src={socialImg.imgPath} 
-                    alt="social icon" 
+                  <img
+                    src={socialImg.imgPath}
+                    alt="social icon"
                     className="cursor-pointer"
                   />
                 </a>
